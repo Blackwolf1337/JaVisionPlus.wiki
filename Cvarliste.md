@@ -1,0 +1,16 @@
+1. v_adminEffectDuration
+1. v_allowForceCombo
+1. v_allowJetpack
+1. v_allowJetpackUnlimitedFuel
+1. v_allowLedgeGrab
+1. v_Hook
+1. v_HookDelay
+1. v_hookSpeed
+1. v_forcegripUpdaterate
+1. v_chatProtection
+1. v_voteDelay
+1. v_renameTime
+1. v_slapDistance
+1. v_slaydismember
+1. v_slideOnHead
+1. jp_cinfo
